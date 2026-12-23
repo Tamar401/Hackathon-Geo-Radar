@@ -24,7 +24,7 @@ Built for the **Generative Engine Optimization (GEO)** hackathon.
 
 ### 1. Clone
 ```bash
-git clone https://github.com/tamifalk/GEO_RADAR.git
+git clone https://github.com/Tamar401/Hackathon-Geo-Radar.git
 cd Hackathon-Geo-Radar
 ```
 
@@ -81,7 +81,7 @@ User → Streamlit UI
 - **Python 3.10+**, **Streamlit**
 - **google-genai** (Gemini 2.5 Flash with `google_search` tool)
 - **openai** (o4-mini with `web_search` via Responses API)
-- **anthropic** (Claude Sonnet 4 with `web_search_20250305` tool)
+- **anthropic** (Claude Sonnet 4.6 with `web_search_20250305` tool)
 - **plotly** for gauge/visuals
 - **python-dotenv** for config
 
@@ -90,7 +90,11 @@ User → Streamlit UI
 ## 📁 Project structure
 
 ```
-├── app.py              # Main Streamlit app (single-file)
+├── app.py              # Main Streamlit entry point
+├── pages/              # Dashboard, audit detail and comparison pages
+├── components/         # Shared styling and UI helpers
+├── utils/              # AI engine, analysis logic and prompts
+├── data/               # Audit questions (JSON)
 ├── .env.example        # Template for API keys
 ├── .gitignore
 ├── requirements.txt
