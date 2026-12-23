@@ -1,5 +1,7 @@
 # 📡 GEO Radar — AI Brand Visibility Audit
 
+![GEO Radar home screen](screenshot.png)
+
 Streamlit-based tool that audits how top AI models (**ChatGPT**, **Gemini**, **Claude**) answer real insurance-domain questions, and measures whether a target brand (default: **ביטוח ישיר / Direct Insurance**) is mentioned — across answers, sources, and the models' own reasoning.
 
 Built for the **Generative Engine Optimization (GEO)** hackathon.
